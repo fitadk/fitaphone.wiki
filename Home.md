@@ -4,7 +4,7 @@ We are a group of developers poking around with lowend phones - looking into han
 
 So - the fitaphone project involves:
 - fixing old mobile phones
-- messing around with freeswitch
+- messing around with [freeswitch](https://freeswitch.com/oss/getting-started/)
 - hacking on user admin system
 
 
