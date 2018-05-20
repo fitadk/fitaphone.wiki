@@ -7,4 +7,7 @@ So - the fitaphone project involves:
 - messing around with [freeswitch](https://freeswitch.com/oss/getting-started/)
 - hacking on user admin system
 
+Currently we have been talking about these technologies for the project:
+- Elm for the frontend
+- Elixir for the backend
 
